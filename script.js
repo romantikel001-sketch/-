@@ -2,7 +2,7 @@ const canvas = document.getElementById("gameCanvas");
 const ctx = canvas.getContext("2d");
 
 
-const box = 25;
+const box = 20;
 let canvasSize = Math.min(window.innerWidth * 0.9, 400);
 canvas.width = canvas.height = Math.floor(canvasSize / box) * box;
 
@@ -76,3 +76,4 @@ function draw() {
 }
 
 let game = setInterval(draw, 120);
+
