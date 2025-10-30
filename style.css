@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+canvas {
+  background: #222;
+  border: 3px solid #00ff66;
+  width: 90vw;
+  max-width: 400px;
+  height: 90vw;
+  max-height: 400px;
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.controls button {
+  background: #00ff66;
+  border: none;
+  color: #111;
+  font-size: 24px;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.controls button:active {
+  background: #00cc55;
+}
+
+.controls .middle {
+  display: flex;
+  justify-content: center;
+}
